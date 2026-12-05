@@ -1,0 +1,1 @@
+/home/zaharov/programming/Lab3.4/rust/algorithmBanker/target/debug/algorithmBanker: /home/zaharov/programming/Lab3.4/rust/algorithmBanker/src/banker.rs /home/zaharov/programming/Lab3.4/rust/algorithmBanker/src/main.rs
