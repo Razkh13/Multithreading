@@ -30,7 +30,7 @@ void process_multi_thread(const std::vector<Domino>& data, std::vector<std::atom
 }
 
 int main() {
-    long long array_size_ll;
+    int array_size_ll;
     int num_threads, max_pip;
     int m1_a, m1_b, m2_a, m2_b;
     std::cout << "Размер массива (до 500000000): ";
